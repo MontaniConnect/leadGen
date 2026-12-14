@@ -56,7 +56,7 @@ end
 
 gem "csv", "~> 3.3"
 
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.16"
 gem "faraday-retry", "~> 2.4"
 gem "faraday-follow_redirects", "~> 0.5.0"
 gem "nokogiri", "~> 1.19"
