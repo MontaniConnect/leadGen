@@ -54,7 +54,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 
 gem "faraday", "~> 2.15"
 gem "faraday-retry", "~> 2.4"
